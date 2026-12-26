@@ -1,1 +1,20 @@
 /* Add CSS Styling */
+.odd{
+    background-color: lightpink;
+     font-family: "dejavu sans", Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.odd.even{
+    font-size: 24px;
+}
+
+#one{
+    color: blue;
+    font-size: 36px;
+}
+
+#two{
+    background-color: lightgreen;
+    font-size: 24px;
+    font-weight: bold;
+}
